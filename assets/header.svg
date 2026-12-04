@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="t d">
+  <title id="t">Felipe Marcos · fundador da Yoppi</title>
+  <desc id="d">Terminal animado: whoami mostra Felipe Marcos, fundador da Yoppi, desenvolvedor full stack e DevOps; o comando seguinte lista os produtos no ar.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#070b1c"/>
+      <stop offset="1" stop-color="#171c52"/>
+    </linearGradient>
+    <radialGradient id="glow" cx=".85" cy=".2" r=".6">
+      <stop offset="0" stop-color="#6366f1" stop-opacity=".45"/>
+      <stop offset="1" stop-color="#6366f1" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="name" x1="0" x2="1">
+      <stop offset="0" stop-color="#fff"/>
+      <stop offset=".7" stop-color="#c7d2fe"/>
+      <stop offset="1" stop-color="#67e8f9"/>
+    </linearGradient>
+    <clipPath id="c1"><rect class="type t1" x="58" y="96" height="34" width="900"/></clipPath>
+    <clipPath id="c3"><rect class="type t3" x="56" y="246" height="30" width="900"/></clipPath>
+  </defs>
+  <style>
+    .m { font-family: 'JetBrains Mono', 'Cascadia Code', Consolas, 'Courier New', monospace; }
+    .f { font-family: 'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif; }
+    .type { animation: type 1.4s steps(28) both; }
+    .t1 { animation-delay: .4s; }
+    .t3 { animation-duration: 1.6s; animation-delay: 4.2s; }
+    @keyframes type { from { width: 0; } to { width: 900px; } }
+    .show { opacity: 0; animation: show .6s ease-out forwards; }
+    .s2 { animation-delay: 2s; } .s2b { animation-delay: 2.5s; } .s2c { animation-delay: 3s; }
+    .s4 { animation-delay: 6s; } .s4b { animation-delay: 6.25s; } .s4c { animation-delay: 6.5s; } .s4d { animation-delay: 6.75s; } .s4e { animation-delay: 7s; } .s4f { animation-delay: 7.25s; }
+    @keyframes show { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+    .caret { animation: blink 1s steps(1) infinite; }
+    @keyframes blink { 50% { opacity: 0; } }
+    .orbit { transform-origin: 1040px 150px; animation: spin 30s linear infinite; }
+    @keyframes spin { to { transform: rotate(360deg); } }
+  </style>
+
+  <rect width="1200" height="360" rx="18" fill="url(#bg)"/>
+  <rect width="1200" height="360" rx="18" fill="url(#glow)"/>
+
+  <!-- barra da janela -->
+  <circle cx="40" cy="34" r="7" fill="#ff5f57"/><circle cx="62" cy="34" r="7" fill="#febc2e"/><circle cx="84" cy="34" r="7" fill="#28c840"/>
+  <text class="m" x="600" y="39" font-size="14" fill="#8b949e" text-anchor="middle">felipe@yoppi: ~</text>
+  <line x1="0" x2="1200" y1="58" y2="58" stroke="#ffffff" stroke-opacity=".06"/>
+
+  <!-- $ whoami -->
+  <g clip-path="url(#c1)">
+    <text class="m" x="40" y="120" font-size="22"><tspan fill="#3fb950">$</tspan><tspan fill="#e6edf3"> whoami</tspan></text>
+  </g>
+  <text class="m" x="40" y="120" font-size="22" fill="#3fb950">$</text>
+  <text class="f show s2" x="40" y="176" font-size="46" font-weight="800" fill="url(#name)">Felipe Marcos</text>
+  <text class="m show s2b" x="42" y="208" font-size="17" fill="#a5b4fc">fundador da Yoppi · full stack · DevOps · integrações</text>
+  <text class="m show s2c" x="42" y="234" font-size="15" fill="#8b949e">.NET · Angular · NestJS · Go · Docker · Kubernetes · Asterisk</text>
+
+  <!-- comando: yoppi produtos no ar -->
+  <g clip-path="url(#c3)">
+    <text class="m" x="40" y="268" font-size="19"><tspan fill="#3fb950">$</tspan><tspan fill="#e6edf3"> yoppi --produtos --no-ar</tspan></text>
+  </g>
+  <text class="m" x="40" y="268" font-size="19" fill="#3fb950">$</text>
+  <g class="m" font-size="15">
+    <text class="show s4" x="42" y="304" fill="#7c7ff7">● flow</text>
+    <text class="show s4b" x="142" y="304" fill="#38bdf8">● gestão</text>
+    <text class="show s4c" x="262" y="304" fill="#a78bfa">● academy</text>
+    <text class="show s4d" x="392" y="304" fill="#f87171">● health</text>
+    <text class="show s4e" x="502" y="304" fill="#fbbf24">● insights</text>
+    <text class="show s4f" x="632" y="304" fill="#34d399">● scanner</text>
+  </g>
+  <rect class="caret show s4f" x="42" y="320" width="11" height="20" fill="#67e8f9"/>
+
+  <!-- órbita Yoppi -->
+  <g fill="none" stroke="#a5b4fc" stroke-opacity=".3">
+    <circle cx="1040" cy="150" r="70"/>
+    <circle cx="1040" cy="150" r="104" stroke-dasharray="3 8"/>
+  </g>
+  <g class="orbit">
+    <circle cx="1144" cy="150" r="7" fill="#67e8f9"/>
+    <circle cx="988" cy="240" r="6" fill="#a78bfa"/>
+    <circle cx="988" cy="60" r="6" fill="#34d399"/>
+    <circle cx="1110" cy="150" r="5" fill="#fbbf24"/>
+    <circle cx="1005" cy="89" r="5" fill="#f87171"/>
+    <circle cx="1005" cy="211" r="5" fill="#7c7ff7"/>
+  </g>
+  <circle cx="1040" cy="150" r="42" fill="#5b5ef5"/>
+  <text class="f" x="1040" y="167" font-size="48" font-weight="800" fill="#fff" text-anchor="middle">y</text>
+</svg>

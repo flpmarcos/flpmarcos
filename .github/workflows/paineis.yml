@@ -1,0 +1,45 @@
+# Painéis vivos do perfil: status dos produtos Yoppi, nota de segurança dada pelo yoppi-scanner e números do GitHub.
+name: Painéis vivos
+
+on:
+  schedule:
+    - cron: "17 */6 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [scripts/**, .github/workflows/paineis.yml]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: paineis
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
+        with:
+          node-version: 24
+      - name: yoppi-scanner (open source)
+        run: |
+          git clone --depth 1 https://github.com/flp-tech-solutions/yoppi-scanner.git /tmp/scanner
+          cd /tmp/scanner && npm ci --omit=dev --no-audit --no-fund
+      - name: Gerar painéis
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          SCANNER_DIR: /tmp/scanner
+        run: node scripts/build-cards.mjs dist
+      - name: Publicar no branch cards
+        uses: peaceiris/actions-gh-pages@v4
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_branch: cards
+          publish_dir: ./dist
+          force_orphan: true
