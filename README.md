@@ -106,7 +106,7 @@ mindmap
 | [gitops-k3s-argocd-lab](https://github.com/flpmarcos/gitops-k3s-argocd-lab) | GitOps com k3s e Argo CD |
 | [whatsapp-cloud-api](https://github.com/flpmarcos/whatsapp-cloud-api) | Integração com a API do WhatsApp Cloud |
 | [terraform-flpmarcos](https://github.com/flpmarcos/terraform-flpmarcos) | Infraestrutura como código em AWS e GCP |
-| [mini-erp-financeiro](https://github.com/flp-tech-solutions/mini-erp-financeiro) | ERP financeiro em ASP.NET Core: contas, contabilidade, CNAB e conciliação |
+| **Yoppi FinFlow** (em breve) | ERP financeiro open source em .NET 10 + PostgreSQL: contas, aprovação, contabilidade, CNAB e IA |
 
 ## A cobrinha das contribuições
 
