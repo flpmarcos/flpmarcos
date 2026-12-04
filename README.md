@@ -18,12 +18,9 @@ e infraestrutura: código claro, deploy contínuo e segurança desde o primeiro 
 ## Ao vivo agora
 
 <div align="center">
-<table>
-<tr>
-<td><img src="https://raw.githubusercontent.com/flpmarcos/flpmarcos/cards/yoppi-status.svg" alt="Status ao vivo dos produtos Yoppi" width="100%"></td>
-<td><img src="https://raw.githubusercontent.com/flpmarcos/flpmarcos/cards/github-stats.svg" alt="GitHub em números" width="100%"></td>
-</tr>
-</table>
+<img src="https://raw.githubusercontent.com/flpmarcos/flpmarcos/cards/yoppi-status.svg" alt="Status ao vivo dos produtos Yoppi" width="600">
+<br><br>
+<img src="https://raw.githubusercontent.com/flpmarcos/flpmarcos/cards/github-stats.svg" alt="GitHub em números" width="600">
 <sub>Painéis gerados por um GitHub Action deste repositório a cada 6 horas: visita os sites, roda o <a href="https://github.com/flp-tech-solutions/yoppi-scanner">yoppi-scanner</a> em yoppi.com.br e lê os números pela API do GitHub. Sem serviços de terceiros.</sub>
 </div>
 
