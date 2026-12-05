@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="300" viewBox="0 0 600 300" role="img" aria-label="GitHub em números: 2020 contribuições no ano">
+  <title>GitHub em números: 2020 contribuições no ano</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1022"/><stop offset="1" stop-color="#161c4a"/></linearGradient>
+  </defs>
+  <style>
+    .f { font-family: 'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif; } .m { font-family: 'JetBrains Mono', 'Cascadia Code', Consolas, monospace; }
+    .pulse { animation: p 2s ease-in-out infinite; } @keyframes p { 50% { opacity: .3 } }
+    .grow { transform-origin: left; animation: g 1.2s ease-out both; } @keyframes g { from { transform: scaleX(0) } }
+    .up { animation: u .8s ease-out both; } @keyframes u { from { opacity: 0; transform: translateY(8px) } }
+  </style>
+  <rect width="600" height="300" rx="16" fill="url(#bg)" stroke="#30363d"/>
+  <text class="f" x="28" y="44" font-size="20" font-weight="800" fill="#fff">GitHub em números</text>
+  <text class="f" x="28" y="68" font-size="13" fill="#8b949e">@flpmarcos · atualizado em 05/12, 12:42</text>
+  <g class="up" style="animation-delay:0s"><text class="f" x="28" y="112" font-size="26" font-weight="800" fill="#e6edf3">2.020</text>
+    <text class="f" x="28" y="132" font-size="12" fill="#8b949e">contribuições no ano</text></g>
+  <g class="up" style="animation-delay:0.1s"><text class="f" x="168" y="112" font-size="26" font-weight="800" fill="#e6edf3">4 d</text>
+    <text class="f" x="168" y="132" font-size="12" fill="#8b949e">sequência atual</text></g>
+  <g class="up" style="animation-delay:0.2s"><text class="f" x="308" y="112" font-size="26" font-weight="800" fill="#e6edf3">16 d</text>
+    <text class="f" x="308" y="132" font-size="12" fill="#8b949e">maior sequência</text></g>
+  <g class="up" style="animation-delay:0.30000000000000004s"><text class="f" x="448" y="112" font-size="26" font-weight="800" fill="#e6edf3">34</text>
+    <text class="f" x="448" y="132" font-size="12" fill="#8b949e">repositórios públicos</text></g>
+  <rect class="grow" x="28" y="172" width="12" height="24" rx="2" fill="#6366f1" fill-opacity="0.78" style="animation-delay:0s"/>
+  <rect class="grow" x="46.4" y="191.2" width="12" height="4.8" rx="2" fill="#6366f1" fill-opacity="0.516" style="animation-delay:0.02s"/>
+  <rect class="grow" x="64.8" y="194" width="12" height="2" rx="2" fill="#6366f1" fill-opacity="0.15" style="animation-delay:0.04s"/>
+  <rect class="grow" x="83.19999999999999" y="194" width="12" height="2" rx="2" fill="#6366f1" fill-opacity="0.15" style="animation-delay:0.06s"/>
+  <rect class="grow" x="101.6" y="194" width="12" height="2" rx="2" fill="#6366f1" fill-opacity="0.15" style="animation-delay:0.08s"/>
+  <rect class="grow" x="120" y="194" width="12" height="2" rx="2" fill="#6366f1" fill-opacity="0.15" style="animation-delay:0.1s"/>
+  <rect class="grow" x="138.39999999999998" y="194" width="12" height="2" rx="2" fill="#6366f1" fill-opacity="0.15" style="animation-delay:0.12s"/>
+  <rect class="grow" x="156.79999999999998" y="194" width="12" height="2" rx="2" fill="#6366f1" fill-opacity="0.15" style="animation-delay:0.14s"/>
+  <rect class="grow" x="175.2" y="194" width="12" height="2" rx="2" fill="#6366f1" fill-opacity="0.15" style="animation-delay:0.16s"/>
+  <rect class="grow" x="193.6" y="194" width="12" height="2" rx="2" fill="#6366f1" fill-opacity="0.15" style="animation-delay:0.18s"/>
+  <rect class="grow" x="212" y="173.6" width="12" height="22.400000000000002" rx="2" fill="#6366f1" fill-opacity="0.758" style="animation-delay:0.2s"/>
+  <rect class="grow" x="230.39999999999998" y="178.4" width="12" height="17.6" rx="2" fill="#6366f1" fill-opacity="0.6920000000000001" style="animation-delay:0.22s"/>
+  <rect class="grow" x="248.79999999999998" y="194" width="12" height="2" rx="2" fill="#6366f1" fill-opacity="0.15" style="animation-delay:0.24s"/>
+  <rect class="grow" x="267.2" y="194" width="12" height="2" rx="2" fill="#6366f1" fill-opacity="0.47200000000000003" style="animation-delay:0.26s"/>
+  <rect class="grow" x="285.59999999999997" y="194" width="12" height="2" rx="2" fill="#6366f1" fill-opacity="0.15" style="animation-delay:0.28s"/>
+  <rect class="grow" x="304" y="194" width="12" height="2" rx="2" fill="#6366f1" fill-opacity="0.15" style="animation-delay:0.3s"/>
+  <rect class="grow" x="322.4" y="194" width="12" height="2" rx="2" fill="#6366f1" fill-opacity="0.15" style="animation-delay:0.32s"/>
+  <rect class="grow" x="340.79999999999995" y="194" width="12" height="2" rx="2" fill="#6366f1" fill-opacity="0.15" style="animation-delay:0.34s"/>
+  <rect class="grow" x="359.2" y="194" width="12" height="2" rx="2" fill="#6366f1" fill-opacity="0.15" style="animation-delay:0.36s"/>
+  <rect class="grow" x="377.59999999999997" y="194" width="12" height="2" rx="2" fill="#6366f1" fill-opacity="0.15" style="animation-delay:0.38s"/>
+  <rect class="grow" x="396" y="194" width="12" height="2" rx="2" fill="#6366f1" fill-opacity="0.15" style="animation-delay:0.4s"/>
+  <rect class="grow" x="414.4" y="194" width="12" height="2" rx="2" fill="#6366f1" fill-opacity="0.15" style="animation-delay:0.42s"/>
+  <rect class="grow" x="432.79999999999995" y="194" width="12" height="2" rx="2" fill="#6366f1" fill-opacity="0.15" style="animation-delay:0.44s"/>
+  <rect class="grow" x="451.2" y="194" width="12" height="2" rx="2" fill="#6366f1" fill-opacity="0.15" style="animation-delay:0.46s"/>
+  <rect class="grow" x="469.59999999999997" y="194" width="12" height="2" rx="2" fill="#6366f1" fill-opacity="0.15" style="animation-delay:0.48s"/>
+  <rect class="grow" x="487.99999999999994" y="164" width="12" height="32" rx="2" fill="#6366f1" fill-opacity="0.8900000000000001" style="animation-delay:0.5s"/>
+  <rect class="grow" x="506.4" y="175.2" width="12" height="20.8" rx="2" fill="#6366f1" fill-opacity="0.736" style="animation-delay:0.52s"/>
+  <rect class="grow" x="524.8" y="180" width="12" height="16" rx="2" fill="#6366f1" fill-opacity="0.67" style="animation-delay:0.54s"/>
+  <rect class="grow" x="543.1999999999999" y="156" width="12" height="40" rx="2" fill="#6366f1" fill-opacity="1" style="animation-delay:0.56s"/>
+  <rect class="grow" x="561.5999999999999" y="194" width="12" height="2" rx="2" fill="#6366f1" fill-opacity="0.15" style="animation-delay:0.58s"/>
+  <text class="f" x="28" y="214" font-size="11" fill="#8b949e">últimos 30 dias</text>
+  <rect class="grow" x="28.0" y="232" width="172.0" height="10" fill="#f1e05a"/>
+  <rect class="grow" x="200.0" y="232" width="95.5" height="10" fill="#4F5D95"/>
+  <rect class="grow" x="295.5" y="232" width="91.8" height="10" fill="#7355dd"/>
+  <rect class="grow" x="387.3" y="232" width="83.4" height="10" fill="#663399"/>
+  <rect class="grow" x="470.7" y="232" width="61.7" height="10" fill="#e34c26"/>
+  <rect class="grow" x="532.5" y="232" width="39.5" height="10" fill="#AA6746"/>
+  <circle cx="33" cy="266" r="5" fill="#f1e05a"/><text class="f" x="43" y="270" font-size="12" fill="#c9d1d9">JavaScript 32%</text>
+  <circle cx="145" cy="266" r="5" fill="#4F5D95"/><text class="f" x="155" y="270" font-size="12" fill="#c9d1d9">PHP 18%</text>
+  <circle cx="257" cy="266" r="5" fill="#7355dd"/><text class="f" x="267" y="270" font-size="12" fill="#c9d1d9">C# 17%</text>
+  <circle cx="369" cy="266" r="5" fill="#663399"/><text class="f" x="379" y="270" font-size="12" fill="#c9d1d9">CSS 15%</text>
+  <circle cx="481" cy="266" r="5" fill="#e34c26"/><text class="f" x="491" y="270" font-size="12" fill="#c9d1d9">HTML 11%</text>
+
+</svg>
