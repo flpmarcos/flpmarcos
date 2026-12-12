@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="448" viewBox="0 0 600 448" role="img" aria-label="Yoppi ao vivo: 7 de 7 produtos no ar">
+  <title>Yoppi ao vivo: 7 de 7 produtos no ar</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1022"/><stop offset="1" stop-color="#161c4a"/></linearGradient>
+  </defs>
+  <style>
+    .f { font-family: 'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif; } .m { font-family: 'JetBrains Mono', 'Cascadia Code', Consolas, monospace; }
+    .pulse { animation: p 2s ease-in-out infinite; } @keyframes p { 50% { opacity: .3 } }
+    .grow { transform-origin: left; animation: g 1.2s ease-out both; } @keyframes g { from { transform: scaleX(0) } }
+    .up { animation: u .8s ease-out both; } @keyframes u { from { opacity: 0; transform: translateY(8px) } }
+  </style>
+  <rect width="600" height="448" rx="16" fill="url(#bg)" stroke="#30363d"/>
+  <text class="f" x="28" y="44" font-size="20" font-weight="800" fill="#fff">Yoppi ao vivo</text>
+  <text class="f" x="28" y="68" font-size="13" fill="#8b949e">7 de 7 no ar · verificado em 12/12, 06:41</text>
+  <g class="up" style="animation-delay:0s">
+    <rect x="28" y="82" width="544" height="30" rx="8" fill="#ffffff" fill-opacity=".03"/>
+    <rect x="40" y="91" width="12" height="12" rx="3" fill="#6366f1"/>
+    <text class="f" x="62" y="102" font-size="15" font-weight="700" fill="#e6edf3">Yoppi</text>
+    <text class="m" x="160" y="102" font-size="13" fill="#8b949e">yoppi.com.br</text>
+    <circle class="pulse" cx="450" cy="97" r="5" fill="#3fb950"/>
+    <text class="f" x="462" y="102" font-size="13" fill="#3fb950">no ar</text>
+    <text class="m" x="556" y="102" font-size="13" fill="#c9d1d9" text-anchor="end">755 ms</text>
+  </g>
+  <g class="up" style="animation-delay:0.08s">
+    <rect x="28" y="120" width="544" height="30" rx="8" fill="#ffffff" fill-opacity=".03"/>
+    <rect x="40" y="129" width="12" height="12" rx="3" fill="#5b5ef5"/>
+    <text class="f" x="62" y="140" font-size="15" font-weight="700" fill="#e6edf3">Flow</text>
+    <text class="m" x="160" y="140" font-size="13" fill="#8b949e">flow.yoppi.com.br</text>
+    <circle class="pulse" cx="450" cy="135" r="5" fill="#3fb950"/>
+    <text class="f" x="462" y="140" font-size="13" fill="#3fb950">no ar</text>
+    <text class="m" x="556" y="140" font-size="13" fill="#c9d1d9" text-anchor="end">652 ms</text>
+  </g>
+  <g class="up" style="animation-delay:0.16s">
+    <rect x="28" y="158" width="544" height="30" rx="8" fill="#ffffff" fill-opacity=".03"/>
+    <rect x="40" y="167" width="12" height="12" rx="3" fill="#0ea5e9"/>
+    <text class="f" x="62" y="178" font-size="15" font-weight="700" fill="#e6edf3">Gestão</text>
+    <text class="m" x="160" y="178" font-size="13" fill="#8b949e">gestao.yoppi.com.br</text>
+    <circle class="pulse" cx="450" cy="173" r="5" fill="#3fb950"/>
+    <text class="f" x="462" y="178" font-size="13" fill="#3fb950">no ar</text>
+    <text class="m" x="556" y="178" font-size="13" fill="#c9d1d9" text-anchor="end">761 ms</text>
+  </g>
+  <g class="up" style="animation-delay:0.24s">
+    <rect x="28" y="196" width="544" height="30" rx="8" fill="#ffffff" fill-opacity=".03"/>
+    <rect x="40" y="205" width="12" height="12" rx="3" fill="#8b5cf6"/>
+    <text class="f" x="62" y="216" font-size="15" font-weight="700" fill="#e6edf3">Academy</text>
+    <text class="m" x="160" y="216" font-size="13" fill="#8b949e">academy.yoppi.com.br</text>
+    <circle class="pulse" cx="450" cy="211" r="5" fill="#3fb950"/>
+    <text class="f" x="462" y="216" font-size="13" fill="#3fb950">no ar</text>
+    <text class="m" x="556" y="216" font-size="13" fill="#c9d1d9" text-anchor="end">692 ms</text>
+  </g>
+  <g class="up" style="animation-delay:0.32s">
+    <rect x="28" y="234" width="544" height="30" rx="8" fill="#ffffff" fill-opacity=".03"/>
+    <rect x="40" y="243" width="12" height="12" rx="3" fill="#ef4444"/>
+    <text class="f" x="62" y="254" font-size="15" font-weight="700" fill="#e6edf3">Health</text>
+    <text class="m" x="160" y="254" font-size="13" fill="#8b949e">health.yoppi.com.br</text>
+    <circle class="pulse" cx="450" cy="249" r="5" fill="#3fb950"/>
+    <text class="f" x="462" y="254" font-size="13" fill="#3fb950">no ar</text>
+    <text class="m" x="556" y="254" font-size="13" fill="#c9d1d9" text-anchor="end">920 ms</text>
+  </g>
+  <g class="up" style="animation-delay:0.4s">
+    <rect x="28" y="272" width="544" height="30" rx="8" fill="#ffffff" fill-opacity=".03"/>
+    <rect x="40" y="281" width="12" height="12" rx="3" fill="#f59e0b"/>
+    <text class="f" x="62" y="292" font-size="15" font-weight="700" fill="#e6edf3">Insights</text>
+    <text class="m" x="160" y="292" font-size="13" fill="#8b949e">insights.yoppi.com.br</text>
+    <circle class="pulse" cx="450" cy="287" r="5" fill="#3fb950"/>
+    <text class="f" x="462" y="292" font-size="13" fill="#3fb950">no ar</text>
+    <text class="m" x="556" y="292" font-size="13" fill="#c9d1d9" text-anchor="end">706 ms</text>
+  </g>
+  <g class="up" style="animation-delay:0.48s">
+    <rect x="28" y="310" width="544" height="30" rx="8" fill="#ffffff" fill-opacity=".03"/>
+    <rect x="40" y="319" width="12" height="12" rx="3" fill="#10b981"/>
+    <text class="f" x="62" y="330" font-size="15" font-weight="700" fill="#e6edf3">Scanner</text>
+    <text class="m" x="160" y="330" font-size="13" fill="#8b949e">scanner.yoppi.com.br</text>
+    <circle class="pulse" cx="450" cy="325" r="5" fill="#3fb950"/>
+    <text class="f" x="462" y="330" font-size="13" fill="#3fb950">no ar</text>
+    <text class="m" x="556" y="330" font-size="13" fill="#c9d1d9" text-anchor="end">893 ms</text>
+  </g>
+  <line x1="28" x2="572" y1="376" y2="376" stroke="#30363d"/>
+  <rect x="28" y="388" width="44" height="44" rx="10" fill="none" stroke="#3fb950" stroke-width="2"/>
+  <text class="f" x="50" y="419" font-size="24" font-weight="800" fill="#3fb950" text-anchor="middle">A</text>
+  <text class="f" x="86" y="406" font-size="14" font-weight="700" fill="#e6edf3">Segurança de yoppi.com.br: 97/100 · pós-quântico ✓</text>
+  <text class="f" x="86" y="426" font-size="12" fill="#8b949e">nota dada pelo yoppi-scanner (open source), rodando dentro deste perfil</text>
+
+</svg>
