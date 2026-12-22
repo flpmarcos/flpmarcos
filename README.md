@@ -38,10 +38,10 @@ real e telefone no navegador. É também a central de suporte dos outros produto
 </details>
 
 <details>
-<summary><b>🩺 Yoppi Health</b> · glosa, XML TISS e o plano de saúde</summary>
+<summary><b>🩺 Yoppi Health</b> · tabela TUSS, XML TISS e operadoras, grátis</summary>
 
-Recurso de glosa com o motivo oficial e os prazos da ANS, validador XML TISS (3.03 a 4.03), tabela TUSS e auditoria da
-fatura do plano para empresas. → [health.yoppi.com.br](https://health.yoppi.com.br)
+Ferramentas grátis para a saúde suplementar: tabela TUSS completa com histórico, validador XML TISS (3.03 a 4.03) e
+raio-X das operadoras (IDSS, reclamações e reajuste), com os dados oficiais da ANS. → [health.yoppi.com.br](https://health.yoppi.com.br)
 
 </details>
 
